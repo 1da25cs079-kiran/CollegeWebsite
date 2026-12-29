@@ -1,2 +1,3 @@
-Initial college information
+College information updated by remote developer
+
 
